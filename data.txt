@@ -1,0 +1,17 @@
+# linkedin Icon : 
+fab fa-linkedin
+
+# Twitter Icon : 
+fab fa-twitter
+
+# Youtube Icon :
+fab fa-youtube
+
+# Web Icon :
+fas fa-code
+
+# Chatbot Icon :
+fas fa-robot
+
+# Game Development Icon :
+fas fa-gamepad

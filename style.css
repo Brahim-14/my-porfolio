@@ -1,0 +1,368 @@
+/* Portfolio styling: gradient background + modern glass-card effects */
+
+:root {
+  --bg-dark: #090d1f;
+  --bg-purple: #211044;
+  --blue: #4e9eff;
+  --purple: #9b6bff;
+  --text: #f7f7ff;
+  --muted: #c9cbe0;
+  --glass: rgba(255, 255, 255, 0.09);
+  --glass-border: rgba(255, 255, 255, 0.16);
+}
+
+* {
+  font-family: "Poppins", sans-serif;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
+
+body {
+  min-height: 100vh;
+  color: var(--text);
+  background: linear-gradient(135deg, var(--bg-dark) 0%, #111b3d 45%, var(--bg-purple) 100%);
+  background-attachment: fixed;
+}
+
+header {
+  width: 100%;
+  position: fixed;
+  top: 0;
+  left: 0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 14px 8%;
+  background: rgba(9, 13, 31, 0.78);
+  border-bottom: 1px solid var(--glass-border);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  z-index: 999;
+}
+
+nav a {
+  color: var(--muted);
+  text-decoration: none;
+  font-size: 1.05em;
+  font-weight: 500;
+  padding-left: 30px;
+  transition: color 0.25s ease;
+}
+
+nav a:hover,
+nav a:focus-visible {
+  color: var(--blue);
+}
+
+.logo {
+  color: #fff;
+  text-decoration: none;
+  font-size: 1.55em;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+section {
+  padding: 100px 10%;
+  scroll-margin-top: 70px;
+}
+
+.main {
+  width: 100%;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  background:
+    linear-gradient(110deg, rgba(7, 11, 29, 0.94), rgba(27, 18, 61, 0.72), rgba(18, 42, 87, 0.55)),
+    url("images/background.png") no-repeat center / cover;
+  background-attachment: scroll, fixed;
+}
+
+.main h2 {
+  color: #fff;
+  font-size: 1.4em;
+  font-weight: 500;
+}
+
+.main h2 span {
+  display: inline-block;
+  margin-top: 10px;
+  color: var(--blue);
+  font-size: clamp(2.2rem, 5vw, 3.4rem);
+  font-weight: 700;
+  text-shadow: 0 0 28px rgba(78, 158, 255, 0.25);
+}
+
+.main h3 {
+  color: var(--muted);
+  font-size: 1.7em;
+  font-weight: 600;
+  letter-spacing: 1px;
+  margin-top: 10px;
+  margin-bottom: 30px;
+}
+
+.main-btn {
+  color: #fff;
+  background: linear-gradient(110deg, #347cf6, #8757ed);
+  text-decoration: none;
+  font-size: 1.05em;
+  font-weight: 600;
+  display: inline-block;
+  padding: 0.95em 2.1em;
+  letter-spacing: 1px;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 14px;
+  margin-bottom: 40px;
+  box-shadow: 0 10px 28px rgba(65, 92, 220, 0.28);
+  transition: transform 0.3s ease, box-shadow 0.3s ease, filter 0.3s ease;
+}
+
+.main-btn:hover {
+  transform: translateY(-4px);
+  filter: brightness(1.12);
+  box-shadow: 0 15px 34px rgba(90, 105, 255, 0.38);
+}
+
+.social-icons a {
+  color: #fff;
+  font-size: 1.7em;
+  padding-right: 25px;
+  transition: color 0.25s ease, transform 0.25s ease;
+  display: inline-block;
+}
+
+.social-icons a:hover {
+  color: var(--blue);
+  transform: translateY(-3px);
+}
+
+/* Skills and contact cards */
+.cards,
+.cards-contact {
+  background: linear-gradient(135deg, rgba(14, 22, 52, 0.5), rgba(54, 28, 91, 0.32));
+}
+
+.title {
+  display: flex;
+  justify-content: center;
+  color: #a9caff;
+  font-size: 2.2em;
+  font-weight: 800;
+  margin-bottom: 30px;
+  text-transform: capitalize;
+}
+
+.content {
+  display: flex;
+  justify-content: center;
+  flex-direction: row;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.card {
+  color: var(--text);
+  background: var(--glass);
+  width: 21.25em;
+  border: 1px solid var(--glass-border);
+  box-shadow: 0 12px 35px rgba(0, 0, 0, 0.2);
+  border-radius: 16px;
+  padding: 25px;
+  margin: 10px;
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  transition: transform 0.3s ease, background 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-8px);
+  background: rgba(255, 255, 255, 0.13);
+  box-shadow: 0 18px 40px rgba(0, 0, 0, 0.3);
+}
+
+.card .icon {
+  color: #8dbaff;
+  font-size: 5.5em;
+  text-align: center;
+}
+
+.info {
+  text-align: center;
+}
+
+.info h3 {
+  color: #b6d2ff;
+  font-size: 1.2em;
+  font-weight: 700;
+  margin: 10px;
+}
+
+.info p {
+  color: var(--muted);
+  line-height: 1.6;
+}
+
+/* Projects */
+.projects {
+  background: linear-gradient(125deg, rgba(7, 11, 29, 0.82), rgba(35, 18, 68, 0.82));
+}
+
+.projects .content {
+  margin-top: 30px;
+}
+
+.project-cards {
+  background: rgba(255, 255, 255, 0.95);
+  color: #17182b;
+  border-radius: 14px;
+  border: 1px solid rgba(255, 255, 255, 0.35);
+  margin: 12px;
+  min-height: 14em;
+  width: 23em;
+  overflow: hidden;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.25);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.project-cards:hover {
+  transform: translateY(-7px);
+  box-shadow: 0 18px 38px rgba(0, 0, 0, 0.35);
+}
+
+.project-img img {
+  width: 100%;
+  height: 190px;
+  display: block;
+  object-fit: cover;
+}
+
+.project-info {
+  padding: 16px 18px 20px;
+}
+
+.project-info p {
+  display: flex;
+  font-weight: 800;
+  margin-bottom: 10px;
+}
+
+.more-details {
+  color: #386fe0;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.more-details:hover {
+  text-decoration: underline;
+}
+
+/* Footer */
+.footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  padding: 25px 10%;
+  color: var(--muted);
+  background: rgba(5, 8, 20, 0.88);
+  border-top: 1px solid var(--glass-border);
+}
+
+.footer a {
+  color: #a9caff;
+  margin-left: 12px;
+  font-size: 1.2em;
+  transition: color 0.25s ease;
+}
+
+.footer a:hover {
+  color: #fff;
+}
+
+/* Responsive layout */
+@media (max-width: 1023px) {
+  header {
+    padding: 12px 5%;
+  }
+
+  nav a {
+    padding-left: 14px;
+  }
+
+  section {
+    padding: 90px 5%;
+  }
+
+  .title {
+    font-size: 1.8em;
+  }
+
+  .main h3 {
+    font-size: 1.4em;
+  }
+}
+
+@media (max-width: 641px) {
+  body {
+    font-size: 14px;
+  }
+
+  header {
+    align-items: flex-start;
+    gap: 10px;
+    flex-direction: column;
+  }
+
+  .logo {
+    font-size: 1.25em;
+  }
+
+  nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+
+  nav a {
+    padding-left: 0;
+    font-size: 0.95em;
+  }
+
+  .main {
+    padding-top: 130px;
+    background-attachment: scroll, scroll;
+  }
+
+  .main h2 {
+    font-size: 1.1em;
+  }
+
+  .main h3 {
+    font-size: 1.2em;
+  }
+
+  .content {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .card,
+  .project-cards {
+    width: min(100%, 23em);
+  }
+
+  .footer {
+    padding: 22px 5%;
+  }
+}
+
+@media (max-width: 300px) {
+  body {
+    font-size: 11px;
+  }
+}
